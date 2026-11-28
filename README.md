@@ -1,33 +1,39 @@
-Roadmap.sh: Python Job Listings Scraper Beginner Project
-Project Description
+# Roadmap.sh: Python Job Listings Scraper Beginner Project
+
+
+## Project Description
 
 "In this project, you will build a Python web scraper that collects job listings from the Fake Python Jobs website. The scraper will extract information such as the job title, company name, location, and a link to the full job description."
 
-    Because this site is intentionally structured for learning, it’s perfect for beginners. You can focus on understanding HTML structure, selecting elements, and processing data without having to deal with complex anti-scraping protections or legal restrictions.
+> _Because this site is intentionally structured for learning, it’s perfect for beginners. You can focus on understanding HTML structure, selecting elements, and processing data without having to deal with complex anti-scraping protections or legal restrictions._
 
 https://roadmap.sh/projects/job-listings-scraper
-Project Requirements
 
-    Scrape data from https://realpython.github.io/fake-jobs/
 
-    Extract the following fields for each job posting:
+# Project Requirements
 
-        Job title
+1) Scrape data from https://realpython.github.io/fake-jobs/
 
-        Company name
+2) Extract the following fields for each job posting:
 
-        Location
+    * Job title
 
-        Job detail page URL
+    * Company name
 
-    Store the results in a CSV file
+    * Location
 
-Technologies to Use
+    * Job detail page URL
 
-    Python
+3) Store the results in a CSV file
+    
 
-    Requests – to fetch the webpage
 
-    Beautiful Soup (bs4) – to parse and navigate HTML
+# Technologies to Use
 
-    CSV module – to save job listings
+* Python
+
+* Requests – to fetch the webpage
+
+* Beautiful Soup (bs4) – to parse and navigate HTML
+
+* CSV module – to save the jobs data
